@@ -1,0 +1,43 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Database
+src/database/*.db
+src/database/*.db-journal
+
+# Uploads
+src/uploads/
+
+# Environment variables
+.env
+.env.local
+
+# Node
+node_modules/
+.pnpm-store/
+
+# Build
+src/painel-frontend/dist/
+src/static/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
